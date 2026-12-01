@@ -7,3 +7,4 @@ def isPrime(n):
     return True
 if __name__=="__main__":
     print(isPrime(50))
+
